@@ -79,3 +79,8 @@ sql/analytics_views.sql   notebooks/02_rfm...      notebooks/03_churn...
 - [dashboard/powerbi_spec.md](dashboard/powerbi_spec.md) & `data/processed/powerbi/*.csv`
 - [docs/business_insights.md](docs/business_insights.md)
 - [docs/interview_qa.md](docs/interview_qa.md)
+
+## Power BI Dashboard Screenshots
+| Page 1 — Sales | Page 2 — Customers | Page 3 — Churn Risk |
+|---|---|---|
+| ![Sales](dashboard/screenshots/page1_sales.png) | ![Customers](dashboard/screenshots/page2_customers.png) | ![Churn Risk](dashboard/screenshots/page3_churn.png) |
