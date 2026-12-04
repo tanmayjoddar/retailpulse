@@ -87,6 +87,5 @@ sql/analytics_views.sql   notebooks/02_rfm...      notebooks/03_churn...
 ## Deliverables
 - [docs/data_dictionary.md](docs/data_dictionary.md) & [docs/data_quality_report.md](docs/data_quality_report.md)
 - [docs/sql_analysis.md](docs/sql_analysis.md)
-- [dashboard/powerbi_spec.md](dashboard/powerbi_spec.md) & `data/processed/powerbi/*.csv`
+- [dashboard/powerbi_spec.md](dashboard/powerbi_spec.md)
 - [docs/business_insights.md](docs/business_insights.md)
-- [docs/interview_qa.md](docs/interview_qa.md)
